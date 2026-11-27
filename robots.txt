@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /content/
+
+Sitemap: https://oathwise.topjow.org/sitemap.xml

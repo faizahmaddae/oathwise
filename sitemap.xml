@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://oathwise.topjow.org/</loc></url>
+  <url><loc>https://oathwise.topjow.org/privacy/</loc></url>
+  <url><loc>https://oathwise.topjow.org/terms/</loc></url>
+  <url><loc>https://oathwise.topjow.org/support/</loc></url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/ps/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+  <url>
+    <loc>https://oathwise.topjow.org/questions/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oathwise.topjow.org/questions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oathwise.topjow.org/questions/es/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://oathwise.topjow.org/questions/vi/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="fa-AF" href="https://oathwise.topjow.org/questions/fa/"/>
+    <xhtml:link rel="alternate" hreflang="ps" href="https://oathwise.topjow.org/questions/ps/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://oathwise.topjow.org/questions/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oathwise.topjow.org/questions/"/>
+  </url>
+</urlset>

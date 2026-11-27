@@ -7,6 +7,10 @@ https://oathwise.topjow.org/ (custom domain; see `CNAME`)
 * `/privacy/` — Privacy Policy (for Google Play and the App Store)
 * `/terms/` — Terms of Use
 * `/support/` — Help and support (support@topjow.org)
+* `/questions/` — the 128 civics questions of the 2025 test with answers, in
+  English, and with translations in `/questions/es/`, `/questions/vi/`,
+  `/questions/fa/`, `/questions/ps/` and `/questions/ar/`
+* `/sitemap.xml`, `/robots.txt` — for search engines
 * `/content/` — study content updates the app downloads
   (`manifest.json`, current officials, alerts and guide)
 
