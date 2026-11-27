@@ -1,12 +1,20 @@
 {
-  "updated": "2026-09-27",
+  "updated": "2026-11-27",
   "alerts": [
     {
       "id": "elections-2026",
       "from": "2026-10-01",
-      "until": "2027-02-28",
+      "until": "2026-11-03",
       "style": "warning",
       "text": "The elections on November 3, 2026 may change the answers about your U.S. senators, U.S. representative, governor and the Speaker of the House. The new Congress begins on January 3, 2027. At your interview, answer with the officials serving on that day.",
+      "url": "https://www.uscis.gov/citizenship/testupdates"
+    },
+    {
+      "id": "elections-2026-after",
+      "from": "2026-11-04",
+      "until": "2027-02-28",
+      "style": "warning",
+      "text": "The November 3, 2026 elections chose new members of Congress and some new governors. Until they take office (the new Congress begins on January 3, 2027), the officials serving now are still the right answers. At your interview, name the officials serving on that day.",
       "url": "https://www.uscis.gov/citizenship/testupdates"
     },
     {
